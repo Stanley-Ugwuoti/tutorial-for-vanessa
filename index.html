@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Model Answer & Marking Scheme: GET 202 CA2</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1, h2, h3 {
+            color: #004d99;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #004d99;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .marks {
+            color: #cc0000;
+            font-weight: bold;
+            float: right;
+        }
+        .solution-box {
+            background-color: #f9f9f9;
+            border-left: 4px solid #004d99;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        .step {
+            margin-bottom: 10px;
+        }
+        svg {
+            display: block;
+            margin: 15px auto;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Model Answer & Marking Scheme</h1>
+        <h2>GET 202: Applied Electricity II - CA 2</h2>
+        <p><strong>Total Marks: 15 Marks</strong></p>
+    </div>
+
+    <h3>Question 1: Three-Phase Systems & Rectification <span class="marks">(5 Marks)</span></h3>
+    <div class="solution-box">
+        <div class="step">
+            <strong>A. Calculations <span class="marks">(2 Marks)</span></strong><br>
+            <ul>
+                <li><strong>Phase Voltage (V<sub>p</sub>):</strong> For a Star connection, V<sub>p</sub> = V<sub>L</sub> / &radic;3 <br>
+                V<sub>p</sub> = 400 / 1.732 &asymp; <strong>230.94 V</strong> <em>(0.5 Mark)</em></li>
+                <li><strong>Phase Impedance (Z<sub>p</sub>):</strong> Z<sub>p</sub> = &radic;(R<sup>2</sup> + X<sub>L</sub><sup>2</sup>) <br>
+                Z<sub>p</sub> = &radic;(10<sup>2</sup> + 10<sup>2</sup>) = &radic;200 &asymp; <strong>14.14 &Omega;</strong> <em>(1.0 Mark - award full marks for 10 + j10 &Omega; or 14.14&ang;45&deg; &Omega;)</em></li>
+                <li><strong>Line Current (I<sub>L</sub>):</strong> In Star, I<sub>L</sub> = I<sub>p</sub> = V<sub>p</sub> / Z<sub>p</sub> <br>
+                I<sub>L</sub> = 230.94 / 14.14 &asymp; <strong>16.33 A</strong> <em>(0.5 Mark)</em></li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <strong>B. Configuration Change <span class="marks">(1 Mark)</span></strong><br>
+            <ul>
+                <li>If reconfigured to Delta, V<sub>p</sub> = V<sub>L</sub> = 400 V.</li>
+                <li>New Phase Current (I<sub>p</sub>) = 400 / 14.14 = 28.29 A.</li>
+                <li>New Line Current (I<sub>L</sub>) = &radic;3 &times; I<sub>p</sub> = 1.732 &times; 28.29 &asymp; <strong>49.0 A</strong>.<br>
+                <em>(Alternatively, I<sub>L(Delta)</sub> = 3 &times; I<sub>L(Star)</sub> = 3 &times; 16.33 = 48.99 A). (1.0 Mark)</em></li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <strong>C. Rectification <span class="marks">(2 Marks)</span></strong><br>
+            <ul>
+                <li><strong>i. RMS Value:</strong> The single-phase input (Phase-to-Neutral) is V<sub>p</sub> = <strong>230.94 V</strong>. <em>(0.5 Mark)</em></li>
+                <li><strong>ii. Circuit Diagram:</strong> <em>(1.0 Mark - 0.5 for correct bridge, 0.5 for parallel capacitor)</em></li>
+            </ul>
+            
+            <svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="100" r="15" stroke="black" stroke-width="2" fill="none"/>
+                <path d="M 40 100 Q 45 90 50 100 T 60 100" stroke="black" stroke-width="1.5" fill="none"/>
+                <text x="30" y="135" font-size="12">231V AC</text>
+                
+                <path d="M 150 50 L 200 100 L 150 150 L 100 100 Z" stroke="black" stroke-width="2" fill="none"/>
+                
+                <polygon points="165,65 185,85 175,95" fill="black"/>
+                <line x1="180" y1="80" x2="190" y2="90" stroke="black" stroke-width="2"/>
+                <polygon points="185,115 165,135 175,145" fill="black"/>
+                <line x1="190" y1="110" x2="180" y2="120" stroke="black" stroke-width="2"/>
+                <polygon points="135,135 115,115 125,105" fill="black"/>
+                <line x1="120" y1="120" x2="110" y2="110" stroke="black" stroke-width="2"/>
+                <polygon points="115,85 135,65 125,55" fill="black"/>
+                <line x1="110" y1="90" x2="120" y2="80" stroke="black" stroke-width="2"/>
+
+                <line x1="65" y1="100" x2="100" y2="100" stroke="black" stroke-width="2"/> <line x1="50" y1="85" x2="50" y2="20" stroke="black" stroke-width="2"/>
+                <line x1="50" y1="20" x2="200" y2="20" stroke="black" stroke-width="2"/>
+                <line x1="200" y1="20" x2="200" y2="100" stroke="black" stroke-width="2"/> <line x1="150" y1="50" x2="150" y2="30" stroke="black" stroke-width="2"/> <line x1="150" y1="30" x2="320" y2="30" stroke="black" stroke-width="2"/>
+                <line x1="150" y1="150" x2="150" y2="170" stroke="black" stroke-width="2"/> <line x1="150" y1="170" x2="320" y2="170" stroke="black" stroke-width="2"/>
+
+                <line x1="250" y1="30" x2="250" y2="90" stroke="black" stroke-width="2"/>
+                <line x1="235" y1="90" x2="265" y2="90" stroke="black" stroke-width="2"/>
+                <line x1="235" y1="110" x2="265" y2="110" stroke="black" stroke-width="2"/>
+                <line x1="250" y1="110" x2="250" y2="170" stroke="black" stroke-width="2"/>
+                <text x="260" y="105" font-size="12">C</text>
+
+                <line x1="320" y1="30" x2="320" y2="70" stroke="black" stroke-width="2"/>
+                <path d="M 320 70 L 310 75 L 330 85 L 310 95 L 330 105 L 310 115 L 330 125 L 320 130" stroke="black" stroke-width="2" fill="none"/>
+                <line x1="320" y1="130" x2="320" y2="170" stroke="black" stroke-width="2"/>
+                <text x="340" y="105" font-size="12">Load</text>
+            </svg>
+
+            <ul>
+                <li><strong>iii. Peak DC Voltage (V<sub>m</sub>):</strong> V<sub>m</sub> = V<sub>RMS</sub> &times; &radic;2 <br>
+                V<sub>m</sub> = 230.94 &times; 1.414 &asymp; <strong>326.6 V</strong> <em>(0.5 Mark)</em></li>
+            </ul>
+        </div>
+    </div>
+
+    <h3>Question 2: PWM & Semiconductor Electronics <span class="marks">(5 Marks)</span></h3>
+    <div class="solution-box">
+        <div class="step">
+            <strong>A. PWM Control <span class="marks">(1.5 Marks)</span></strong><br>
+            <ul>
+                <li>Duty Cycle (D) = 70% = 0.70</li>
+                <li>V<sub>avg</sub> = D &times; V<sub>s</sub> = 0.70 &times; 20V = <strong>14 V</strong> <em>(1.5 Marks)</em></li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <strong>B. Device Physics <span class="marks">(2 Marks)</span></strong><br>
+            <ul>
+                <li><strong>Zener Curve Sketch:</strong> <em>(1.0 Mark - 0.5 for forward bias, 0.5 for reverse breakdown region labeled)</em></li>
+            </ul>
+            
+            <svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                <line x1="20" y1="100" x2="280" y2="100" stroke="black" stroke-width="1"/>
+                <line x1="200" y1="20" x2="200" y2="180" stroke="black" stroke-width="1"/>
+                <text x="285" y="105" font-size="12">V</text>
+                <text x="195" y="15" font-size="12">I</text>
+                
+                <path d="M 50 180 L 50 102 Q 50 100 100 100 L 200 100 Q 230 100 250 20" stroke="blue" stroke-width="2" fill="none"/>
+                
+                <text x="30" y="195" font-size="12" fill="red">Vz (Breakdown)</text>
+                <line x1="50" y1="95" x2="50" y2="105" stroke="black" stroke-width="1"/>
+            </svg>
+
+            <ul>
+                <li><strong>MOSFET as a Switch:</strong> When the PWM signal at the gate is "High" (above threshold voltage), it creates a conducting channel, allowing current to flow freely (ON state). When the signal is "Low" (zero or below threshold), the channel depletes, blocking current flow (OFF state). <em>(1.0 Mark)</em></li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <strong>C. Design <span class="marks">(1.5 Marks)</span></strong><br>
+            <ul>
+                <li>Voltage across resistor (V<sub>R</sub>) = Supply Voltage (V<sub>s</sub>) - Zener Voltage (V<sub>z</sub>)</li>
+                <li>V<sub>R</sub> = 15V - 5V = 10V <em>(0.5 Mark)</em></li>
+                <li>R<sub>s</sub> = V<sub>R</sub> / I<sub>z</sub> = 10V / 20mA = 10 / 0.02 = <strong>500 &Omega;</strong> <em>(1.0 Mark)</em></li>
+            </ul>
+        </div>
+    </div>
+
+    <h3>Question 3: Control & Communication Systems <span class="marks">(5 Marks)</span></h3>
+    <div class="solution-box">
+        <div class="step">
+            <strong>A. Modeling <span class="marks">(2 Marks)</span></strong><br>
+            <ul>
+                <li><strong>Block Diagram:</strong> <em>(2.0 Marks - 0.5 per correctly labeled primary component/loop)</em></li>
+            </ul>
+            
+            <svg width="600" height="150" viewBox="0 0 600 150" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="50" r="15" stroke="black" stroke-width="2" fill="none"/>
+                <text x="90" y="55" font-size="16">&plus;</text>
+                <text x="96" y="75" font-size="16">&minus;</text>
+                
+                <line x1="10" y1="50" x2="85" y2="50" stroke="black" stroke-width="2" marker-end="url(#arrowhead)"/>
+                <text x="10" y="40" font-size="12">Reference Level</text>
+                
+                <line x1="115" y1="50" x2="160" y2="50" stroke="black" stroke-width="2" marker-end="url(#arrowhead)"/>
+                
+                <rect x="160" y="30" width="80" height="40" stroke="black" stroke-width="2" fill="none"/>
+                <text x="170" y="55" font-size="12">Controller</text>
+                
+                <line x1="240" y1="50" x2="280" y2="50" stroke="black" stroke-width="2" marker-end="url(#arrowhead)"/>
+                
+                <rect x="280" y="30" width="80" height="40" stroke="black" stroke-width="2" fill="none"/>
+                <text x="290" y="55" font-size="12">Valve (Actuator)</text>
+                
+                <line x1="360" y1="50" x2="400" y2="50" stroke="black" stroke-width="2" marker-end="url(#arrowhead)"/>
+                
+                <rect x="400" y="30" width="80" height="40" stroke="black" stroke-width="2" fill="none"/>
+                <text x="410" y="55" font-size="12">Tank (Plant)</text>
+                
+                <line x1="480" y1="50" x2="560" y2="50" stroke="black" stroke-width="2" marker-end="url(#arrowhead)"/>
+                <text x="500" y="40" font-size="12">Water Level (Output)</text>
+                
+                <line x1="520" y1="50" x2="520" y2="120" stroke="black" stroke-width="2"/>
+                <line x1="520" y1="120" x2="360" y2="120" stroke="black" stroke-width="2" marker-end="url(#arrowhead)"/>
+                
+                <rect x="240" y="100" width="120" height="40" stroke="black" stroke-width="2" fill="none"/>
+                <text x="245" y="125" font-size="12">Float (Feedback Sensor)</text>
+                
+                <line x1="240" y1="120" x2="100" y2="120" stroke="black" stroke-width="2"/>
+                <line x1="100" y1="120" x2="100" y2="65" stroke="black" stroke-width="2" marker-end="url(#arrowhead)"/>
+                
+                <defs>
+                    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                        <polygon points="0 0, 10 3.5, 0 7" fill="black" />
+                    </marker>
+                </defs>
+            </svg>
+        </div>
+
+        <div class="step">
+            <strong>B. Signal Modulation <span class="marks">(2 Marks)</span></strong><br>
+            <ul>
+                <li><strong>Definition:</strong> Modulation is the process of varying one or more properties of a periodic waveform (carrier signal) with a modulating signal that contains the information to be transmitted. <em>(1.0 Mark)</em></li>
+                <li><strong>Reasons (Any two of the following for 1.0 Mark - 0.5 each):</strong>
+                    <ul>
+                        <li>To reduce the physical size of the antenna required for transmission.</li>
+                        <li>To allow multiplexing (transmitting multiple signals over the same channel without interference).</li>
+                        <li>To overcome equipment limitations and shift the signal to a more suitable frequency range.</li>
+                        <li>To increase the transmission range/reduce noise.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <strong>C. Systems <span class="marks">(1 Mark)</span></strong><br>
+            <ul>
+                <li><strong>Three Elements:</strong> Transmitter, Channel (or Medium), and Receiver. <em>(0.5 Mark)</em></li>
+                <li><strong>Example of a Channel:</strong> Free space (air/vacuum), Fiber optic cable, Coaxial cable, or Copper wire. <em>(0.5 Mark)</em></li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>
